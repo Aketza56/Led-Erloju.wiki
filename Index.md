@@ -1,11 +1,11 @@
 # Materiala🧰🛠️
 -12 Led
 
--11 Resistentzia 100 Ω
+-11 Erresistentzia 100 Ω
 
--2 Resistentzia 1k Ω
+-2 Erresistentzia 1k Ω
 
--1 Sensor Hall
+-1 Hall sentsorea
 
 -2 Arduino nano
 
@@ -17,7 +17,7 @@
 
 -1 Elikatze Iturria
 
--1 Rele
+-1 Errele
 
 -2 8mm-eko Errodamenduak
 
