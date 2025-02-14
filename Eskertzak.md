@@ -1,6 +1,7 @@
 # Eskertzak
-Electronoobs:https://www.youtube.com/c/ELECTRONOOBSenEspa%C3%B1ol
-[[instagram][instagram.com/electronoobs]]
-https://electronoobs.com/eng_arduino_tut21.php
+Electronoobs: [youtube](https://www.youtube.com/c/ELECTRONOOBSenEspa%C3%B1ol) [instagram](instagram.com/electronoobs) [Web](https://electronoobs.com/eng_arduino_tut21.php)
 
-Editronikx:https://www.youtube.com/watch?v=mM1hFdxax_U
+Editronikx: [youtube](https://www.youtube.com/@editronikx) [Web](https://www.editronikx.com.co/) [instagram](https://www.editronikx.com.co/)
+
+Iker Alonso: [Gmail](iker.alonso04@ikasle.db.eus)
+
