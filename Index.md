@@ -1,5 +1,5 @@
 # Materiala🧰🛠️
--12 Leds.
+-12 Led
 
 -11 Resistentzia 100 Ω
 
