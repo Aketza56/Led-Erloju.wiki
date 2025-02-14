@@ -1,4 +1,4 @@
-# Materiala
+# Materiala🧰🛠️
 -12 Leds.
 
 -11 Resistentzia 100 Ω
