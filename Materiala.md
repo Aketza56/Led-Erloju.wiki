@@ -1,4 +1,6 @@
 #  Material Zerrenda
+
+***
 -12 Leds.
 -11 Resistentzia 100 Ω
 -2 Resistentzia 1k Ω
