@@ -23,4 +23,10 @@
 
 -1 9V-ko Bateria
 
--1 Hagazka Hariztatuta M8,20cm -3 etengailu -1 hartgune enpotrablea emea -1 Pila euskarria
+-1 Hagazka Hariztatuta M8,20cm 
+
+-3 etengailu 
+
+-1 hartgune enpotrablea emea 
+
+-1 Pila euskarria
