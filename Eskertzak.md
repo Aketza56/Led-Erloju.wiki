@@ -1,6 +1,6 @@
 # Eskertzak
 
-Eskerrik asko Electronoobs, Editronikx, Iker Alonso eta Egoitz Solari, Gure Led Erloju proiektua egiteko informazio gehiena beraien webgune eta bideoetatik atera dugu. Iformazio edo proiektu gehiago ikusi nahi ez gero hemen behean beraien kontaktua eta kanalak egongo dira. 👇👇👇
+Eskerrik asko Electronoobs, Editronikx, Iker Alonso eta Egoitz Sola-ri, Gure Led Erloju proiektua egiteko informazio gehiena beraien webgune eta bideoetatik atera dugu. Iformazio edo proiektu gehiago ikusi nahi ez gero hemen behean beraien kontaktua eta kanalak egongo dira. 👇👇👇
 
 Electronoobs:![youtube](https://github.com/user-attachments/assets/97d2d5b7-6019-4462-b942-f18679de0fbb)
 [youtube](https://www.youtube.com/c/ELECTRONOOBSenEspa%C3%B1ol) 
