@@ -11,10 +11,9 @@ Editronikx:
 [Web](https://www.editronikx.com.co/)![instagram](https://github.com/user-attachments/assets/bf5a2650-dce8-4b1b-ba61-7ed3235baf1f) [Instagram](https://www.editronikx.com.co/)
 
 Iker Alonso: ![gmail](https://github.com/user-attachments/assets/7d532bff-af80-4b76-b078-b25fa2dac239)
-[Gmail](iker.alonso04@ikasle.db.eus) ![instagram](https://github.com/user-attachments/assets/bf5a2650-dce8-4b1b-ba61-7ed3235baf1f) 
-[Instagram](https://www.instagram.com/ikeralomunoz?igsh=dmV5bW1oZHB2MWcz)
+[Gmail](iker.alonso04@ikasle.db.eus) ![instagram](https://github.com/user-attachments/assets/bf5a2650-dce8-4b1b-ba61-7ed3235baf1f)[Instagram](https://www.instagram.com/ikeralomunoz?igsh=dmV5bW1oZHB2MWcz)
 
-Egoitz Sola ![gmail](https://github.com/user-attachments/assets/fd29b859-5112-4c88-8873-d8a57094b487) [Gmail](Egoitz.sola@ikasle.db.eus) ![instagram](https://github.com/user-attachments/assets/d3970fad-cec0-4f16-ba3e-288f83ab73ce) [Instagram](https://www.instagram.com/egoiitzsigsh=MXJ1ZHpnMXBqOTM2YQ==)
+Egoitz Sola ![gmail](https://github.com/user-attachments/assets/fd29b859-5112-4c88-8873-d8a57094b487) [Gmail](Egoitz.sola@ikasle.db.eus) ![instagram](https://github.com/user-attachments/assets/d3970fad-cec0-4f16-ba3e-288f83ab73ce)[Instagram](https://www.instagram.com/egoiitzs?igsh=MXJ1ZHpnMXBqOTM2YQ==)
 
 
 [Itzuli](https://github.com/Aketza56/Led-Erloju)
