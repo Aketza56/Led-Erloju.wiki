@@ -1,8 +1,18 @@
 # Eskertzak
-Electronoobs: [youtube](https://www.youtube.com/c/ELECTRONOOBSenEspa%C3%B1ol) [instagram](instagram.com/electronoobs) [Web](https://electronoobs.com/eng_arduino_tut21.php)
+Electronoobs:![youtube](https://github.com/user-attachments/assets/97d2d5b7-6019-4462-b942-f18679de0fbb)
+[youtube](https://www.youtube.com/c/ELECTRONOOBSenEspa%C3%B1ol) 
+![instagram](https://github.com/user-attachments/assets/d3970fad-cec0-4f16-ba3e-288f83ab73ce)
+[instagram](instagram.com/electronoobs) [Web](https://electronoobs.com/eng_arduino_tut21.php)
 
-Editronikx: [youtube](https://www.youtube.com/@editronikx) [Web](https://www.editronikx.com.co/)[instagram](https://www.editronikx.com.co/)
+Editronikx: 
+![youtube](https://github.com/user-attachments/assets/7b3483b6-8f33-45ac-9264-e1767b2fdc6d)
+[youtube](https://www.youtube.com/@editronikx) ![world-wide-web](https://github.com/user-attachments/assets/e6af6fb3-cb6d-479a-b2b8-cae23bd42eb1)
+[Web](https://www.editronikx.com.co/)![instagram](https://github.com/user-attachments/assets/bf5a2650-dce8-4b1b-ba61-7ed3235baf1f) [Instagram](https://www.editronikx.com.co/)
 
-Iker Alonso: [Gmail](iker.alonso04@ikasle.db.eus)
+Iker Alonso: ![gmail](https://github.com/user-attachments/assets/7d532bff-af80-4b76-b078-b25fa2dac239)
+[Gmail](iker.alonso04@ikasle.db.eus)
+
+Egoitz Sola ![gmail](https://github.com/user-attachments/assets/fd29b859-5112-4c88-8873-d8a57094b487) [Gmail](Egoitz.sola@ikasle.db.eus) ![instagram](https://github.com/user-attachments/assets/d3970fad-cec0-4f16-ba3e-288f83ab73ce) [Instagram](https://www.instagram.com/egoiitzs?igsh=MXJ1ZHpnMXBqOTM2YQ==)
+
 
 [Itzuli](https://github.com/Aketza56/Led-Erloju)
