@@ -1,4 +1,7 @@
 # Eskertzak
+
+Eskerrik asko Electronoobs, Editronikx, Iker Alonso eta Egoitz Solari, Gure Led Erloju proiektua egiteko informazio gehiena beraien webgune eta bideoetatik atera dugu. Iformazio edo proiektu gehiago ikusi nahi ez gero hemen behean beraien kontaktua eta kanalak egongo dira. 👇👇👇
+
 Electronoobs:![youtube](https://github.com/user-attachments/assets/97d2d5b7-6019-4462-b942-f18679de0fbb)
 [youtube](https://www.youtube.com/c/ELECTRONOOBSenEspa%C3%B1ol) 
 ![instagram](https://github.com/user-attachments/assets/d3970fad-cec0-4f16-ba3e-288f83ab73ce)
@@ -17,5 +20,8 @@ Iker Alonso: ![gmail](https://github.com/user-attachments/assets/7d532bff-af80-4
 Egoitz Sola ![gmail](https://github.com/user-attachments/assets/fd29b859-5112-4c88-8873-d8a57094b487) [Gmail](Egoitz.sola@ikasle.db.eus) ![instagram](https://github.com/user-attachments/assets/d3970fad-cec0-4f16-ba3e-288f83ab73ce)
 [Instagram](https://www.instagram.com/egoiitzs?igsh=MXJ1ZHpnMXBqOTM2YQ==)
 
+Eskerrik asko gure Led Erloju proiektua irakurtzeagatik 🤗🤗🤗
 
 [Itzuli](https://github.com/Aketza56/Led-Erloju)
+
+
