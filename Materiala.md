@@ -1,35 +1,35 @@
 # Materiala🧰🛠️
--12 Led
+-[12 Led](https://es.aliexpress.com/item/32731407139.html?src=google&pdp_npi=4%40dis%21EUR%211.65%211.15%21%21%21%21%21%40%2112000029313383885%21ppc%21%21%21&src=google&albch=shopping&acnt=439-079-4345&isdl=y&slnk=&plac=&mtctp=&albbt=Google_7_shopping&aff_platform=google&aff_short_key=UneMJZVf&gclsrc=aw.ds&&albagn=888888&&ds_e_adid=&ds_e_matchtype=&ds_e_device=c&ds_e_network=x&ds_e_product_group_id=&ds_e_product_id=es32731407139&ds_e_product_merchant_id=107690358&ds_e_product_country=ES&ds_e_product_language=es&ds_e_product_channel=online&ds_e_product_store_id=&ds_url_v=2&albcp=21840696692&albag=&isSmbAutoCall=false&needSmbHouyi=false&gad_source=1&gclid=CjwKCAiA9IC6BhA3EiwAsbltOFbDCWua25ckedlEbLQQj_I_DOzmy-ErSdvXhrWtSkzf2KkNVwAukBoCigwQAvD_BwE)
 
--11 Erresistentzia 100 Ω
+-[11 Erresistentzia 100 Ω](https://es.aliexpress.com/item/1005006792314640.html?src=google&pdp_npi=4%40dis%21EUR%211.30%211.21%21%21%21%21%21%40%2112000038318790094%21ppc%21%21%21&src=google&albch=shopping&acnt=439-079-4345&isdl=y&slnk=&plac=&mtctp=&albbt=Google_7_shopping&aff_platform=google&aff_short_key=UneMJZVf&gclsrc=aw.ds&&albagn=888888&&ds_e_adid=&ds_e_matchtype=&ds_e_device=c&ds_e_network=x&ds_e_product_group_id=&ds_e_product_id=es1005006792314640&ds_e_product_merchant_id=5344040045&ds_e_product_country=ES&ds_e_product_language=es&ds_e_product_channel=online&ds_e_product_store_id=&ds_url_v=2&albcp=21840696692&albag=&isSmbAutoCall=false&needSmbHouyi=false&gad_source=1&gclid=CjwKCAiA9IC6BhA3EiwAsbltOBRkLH582Ooxl5ZJAADk8kNbwS4e4R6cE1QzTjGNR-zUvnRA8OjazxoC8JMQAvD_BwE)
 
--2 Erresistentzia 1k Ω
+-[2 Erresistentzia 1k Ω](https://es.aliexpress.com/item/1005007053209648.html?src=google&pdp_npi=4%40dis%21EUR%211.40%210.90%21%21%21%21%21%40%2112000039240173683%21ppc%21%21%21&src=google&albch=shopping&acnt=439-079-4345&isdl=y&slnk=&plac=&mtctp=&albbt=Google_7_shopping&aff_platform=google&aff_short_key=UneMJZVf&gclsrc=aw.ds&&albagn=888888&&ds_e_adid=&ds_e_matchtype=&ds_e_device=c&ds_e_network=x&ds_e_product_group_id=&ds_e_product_id=es1005007053209648&ds_e_product_merchant_id=5292788507&ds_e_product_country=ES&ds_e_product_language=es&ds_e_product_channel=online&ds_e_product_store_id=&ds_url_v=2&albcp=21840696692&albag=&isSmbAutoCall=false&needSmbHouyi=false&gad_source=1&gclid=CjwKCAiA9IC6BhA3EiwAsbltOBOHtlIiXt89VzR-cqKx8CwABf6pUXf2R_jgE2MoEqh9cZpm0f32axoCbKwQAvD_BwE)
 
--1 Hall sentsorea
+-[1 Hall sentsorea](https://es.aliexpress.com/item/1005007053209648.html?src=google&pdp_npi=4%40dis%21EUR%211.40%210.90%21%21%21%21%21%40%2112000039240173683%21ppc%21%21%21&src=google&albch=shopping&acnt=439-079-4345&isdl=y&slnk=&plac=&mtctp=&albbt=Google_7_shopping&aff_platform=google&aff_short_key=UneMJZVf&gclsrc=aw.ds&&albagn=888888&&ds_e_adid=&ds_e_matchtype=&ds_e_device=c&ds_e_network=x&ds_e_product_group_id=&ds_e_product_id=es1005007053209648&ds_e_product_merchant_id=5292788507&ds_e_product_country=ES&ds_e_product_language=es&ds_e_product_channel=online&ds_e_product_store_id=&ds_url_v=2&albcp=21840696692&albag=&isSmbAutoCall=false&needSmbHouyi=false&gad_source=1&gclid=CjwKCAiA9IC6BhA3EiwAsbltOBOHtlIiXt89VzR-cqKx8CwABf6pUXf2R_jgE2MoEqh9cZpm0f32axoCbKwQAvD_BwE)
 
--2 Arduino nano
+-[2 Arduino nano](https://es.aliexpress.com/item/1005007094357913.html?UTABTest=aliabtest110382_7682&_randl_currency=EUR&_randl_shipto=ES&src=google&src=google&albch=shopping&acnt=439-079-4345&slnk=&plac=&mtctp=&albbt=Google_7_shopping&gclsrc=aw.ds&albagn=888888&ds_e_adid=&ds_e_matchtype=&ds_e_device=c&ds_e_network=x&ds_e_product_group_id=&ds_e_product_id=es1005007094357913&ds_e_product_merchant_id=5332245236&ds_e_product_country=ES&ds_e_product_language=es&ds_e_product_channel=online&ds_e_product_store_id=&ds_url_v=2&albcp=22050034252&albag=&isSmbAutoCall=false&needSmbHouyi=false&gad_source=1&gclid=Cj0KCQiA_NC9BhCkARIsABSnSTbDapKuZ2RsIWB4K3IAqGY-3OPpiOFf22tJnnxux8IHpazkaq8YOIwaAkENEALw_wcB&aff_fcid=b5cfa692cf1747ea80d89a4e16cda439-1739869131750-02461-UneMJZVf&aff_fsk=UneMJZVf&aff_platform=aaf&sk=UneMJZVf&aff_trace_key=b5cfa692cf1747ea80d89a4e16cda439-1739869131750-02461-UneMJZVf&terminal_id=ad7508f825d64d7699e72365a400b906&OLP=1098900508_f_group2&o_s_id=1098900508&afSmartRedirect=n&gatewayAdapt=glo2esp)
 
--2 Bluetooth HC-05
+-[2 Bluetooth HC-05](https://tienda.bricogeek.com/modulos-bluetooth/800-modulo-bluetooth-hc-05.html?gad_source=1&gclid=CjwKCAiAp4O8BhAkEiwAqv2UqA_6u0N5Fo4VIwK8aK7wgJyoHIgdjfvpajxQaxiEU_vAOXovsyOaHRoCoJwQAvD_BwE´)
  
--1 Motor DC
+-[1 Motor DC](https://es.rs-online.com/web/p/motores-dc/2483716?gb=s)
 
--3 Imanak
+-[3 Iman](https://es.rs-online.com/web/p/imanes-de-neodimio/2192248?gb=s)
 
--1 Elikatze Iturria
+-[1 Elikatze Iturria](https://es.rs-online.com/web/p/fuentes-de-alimentacion-conmutadas/1358944?gb=s)
 
--1 Errele
+-[1 Errele](https://www.amazon.es/HiLetgo-m%C3%B3dulos-canal-aislante-disparador/dp/B0794SWWM8?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&psc=1&smid=A1NBUX8FDB1DWX)
 
--2 8mm-eko Errodamenduak
+-[2 8mm-eko Errodamenduak](https://es.rs-online.com/web/p/rodamientos-de-bolas/6190036?cm_mmc=ES-PLA-DS3A-_-google-_-CSS_ES_ES_Pmax_MFP-_--_-6190036&matchtype=&&gad_source=1&gclid=Cj0KCQiAvvO7BhC-ARIsAGFyToXAjSVfLwwWmwYAcOqwP_BmZlRzULNFmV1rp0lGLzLjfHiX_l6rhyMaAiRbEALw_wcB&gclsrc=aw.ds)
 
--1 9V-ko Bateria
+-[1 9V-ko Bateria](https://tienda.bricogeek.com/baterias-lipo/1155-bateria-lipo-1100mah-2s-74v-120c.html?_gl=1*yd8aqh*_up*MQ..*_gs*MQ..&gclid=CjwKCAiA3ZC6BhBaEiwAeqfvyv6jrljvLGZ_A-e78nxCVSJt9aR0St8ACzgkDhapkpV6Vg3ThfWAuxoCWucQAvD_BwE))
 
--1 Hagazka Hariztatuta M8,20cm 
+-[1 Hagazka Hariztatuta M8,20cm](https://es.rs-online.com/web/p/varillas-roscadas/1757027)
 
--3 etengailu 
+-[3 etengailu](https://www.amazon.es/CABLEPELADO-Interruptor-Deslizante-terminales-Posiciones/dp/B0B6G5WFGR?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&psc=1&smid=A3KFN5UBR4Y2N1)
 
--1 hartgune enpotrablea emea 
+-[1 hartgune enpotrablea emea](https://es.aliexpress.com/item/1005007828376794.html?UTABTest=aliabtest110382_7682&src=google&src=google&albch=shopping&acnt=439-079-4345&slnk=&plac=&mtctp=&albbt=Google_7_shopping&gclsrc=aw.ds&albagn=888888&ds_e_adid=&ds_e_matchtype=&ds_e_device=c&ds_e_network=x&ds_e_product_group_id=&ds_e_product_id=es1005007828376794&ds_e_product_merchant_id=5321908622&ds_e_product_country=ES&ds_e_product_language=es&ds_e_product_channel=online&ds_e_product_store_id=&ds_url_v=2&albcp=21840696692&albag=&isSmbAutoCall=false&needSmbHouyi=false&gad_source=1&gclid=Cj0KCQiA_NC9BhCkARIsABSnSTYr0iJkSO0N8ITGwUYEJZ9ahIlkafiJU3hrpeTsOYO0RUJAx54rsQsaAorjEALw_wcB&aff_fcid=2f438f5da2eb4466af563de6d41b3746-1739869749580-05529-UneMJZVf&aff_fsk=UneMJZVf&aff_platform=aaf&sk=UneMJZVf&aff_trace_key=2f438f5da2eb4466af563de6d41b3746-1739869749580-05529-UneMJZVf&terminal_id=ad7508f825d64d7699e72365a400b906&OLP=1098900508_f_group2&o_s_id=1098900508&afSmartRedirect=n&gatewayAdapt=glo2esp)
 
--1 Pila euskarria
+-[1 Pila euskarria](https://es.rs-online.com/web/p/portapilas/1854754?cm_mmc=ES-PLA-DS3A-_-google-_-CSS_ES_ES_Pmax_RS+PRO-_--_-1854754&matchtype=&&gad_source=1&gclid=Cj0KCQiA_NC9BhCkARIsABSnSTbJhPbfrYKSVWmqql4Ct3XnhGmhN8vjUEjPGli_9zYWj9guzTXZwEgaAnGMEALw_wcB&gclsrc=aw.ds)
 
 
 [Itzuli](https://github.com/Aketza56/Led-Erloju)
