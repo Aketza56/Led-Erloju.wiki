@@ -21,7 +21,7 @@
 
 -[2 8mm-eko Errodamenduak](https://es.rs-online.com/web/p/rodamientos-de-bolas/6190036?cm_mmc=ES-PLA-DS3A-_-google-_-CSS_ES_ES_Pmax_MFP-_--_-6190036&matchtype=&&gad_source=1&gclid=Cj0KCQiAvvO7BhC-ARIsAGFyToXAjSVfLwwWmwYAcOqwP_BmZlRzULNFmV1rp0lGLzLjfHiX_l6rhyMaAiRbEALw_wcB&gclsrc=aw.ds)
 
--[1 9V-ko Bateria](https://tienda.bricogeek.com/baterias-lipo/1155-bateria-lipo-1100mah-2s-74v-120c.html?_gl=1*yd8aqh*_up*MQ..*_gs*MQ..&gclid=CjwKCAiA3ZC6BhBaEiwAeqfvyv6jrljvLGZ_A-e78nxCVSJt9aR0St8ACzgkDhapkpV6Vg3ThfWAuxoCWucQAvD_BwE))
+-[1 9V-ko Bateria](https://tienda.bricogeek.com/baterias-lipo/1155-bateria-lipo-1100mah-2s-74v-120c.html?_gl=1*yd8aqh*_up*MQ..*_gs*MQ..&gclid=CjwKCAiA3ZC6BhBaEiwAeqfvyv6jrljvLGZ_A-e78nxCVSJt9aR0St8ACzgkDhapkpV6Vg3ThfWAuxoCWucQAvD_BwE)
 
 -[1 Hagazka Hariztatuta M8,20cm](https://es.rs-online.com/web/p/varillas-roscadas/1757027)
 
